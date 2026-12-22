@@ -17,3 +17,9 @@ Download an SVG file or use **Copy SVG** to paste the markup into a project.
 ## Run locally
 
 Download the repository and open `index.html`. Keep the JavaScript and CSS files beside it.
+
+## Support
+
+For questions or bug reports, [open an issue](https://github.com/nazyurtal/geoshapez/issues). Include your browser and steps to reproduce the problem.
+
+Maintained by [Naz Yurtal](https://github.com/nazyurtal).
