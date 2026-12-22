@@ -1,7 +1,19 @@
 # geoshapez
 
-Explore geometric forms and turn them into monochrome SVG artwork.
+Build monochrome vector artwork from a library of geometric forms.
 
 [Open geoshapez](https://nazyurtal.github.io/geoshapez/)
 
-Download the project and open `index.html` in a browser. Pick a shape, adjust its variation and rotation, then export the SVG.
+## How to use
+
+1. Choose a form from **Library** and explore its variations.
+2. Adjust the shape parameters, rotation and line settings while watching the preview.
+3. Set the output size and choose whether to include a background.
+
+## Export
+
+Download an SVG file or use **Copy SVG** to paste the markup into a project.
+
+## Run locally
+
+Download the repository and open `index.html`. Keep the JavaScript and CSS files beside it.
