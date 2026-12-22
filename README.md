@@ -1,7 +1,5 @@
 # geoshapez
 
-A browser-based editor for creating monochrome geometric artwork.
+Explore geometric forms and turn them into monochrome SVG artwork.
 
-- Explore a library of 173 mathematical forms.
-- Customize shapes with grouped variations, adjustable parameters, and 3D rotation.
-- Export your design as an SVG.
+Download the project and open `index.html` in a browser. Pick a shape, adjust its variation and rotation, then export the SVG.
